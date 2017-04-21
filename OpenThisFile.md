@@ -1,9 +1,23 @@
+#### Description
+Opens the specified file. Most commonly used to open examples or READMEs.
+
+#### Usage
 ```matlab
 OpenThisFile(name)
 ```
+This function open the file ```name```.
 
-This function opens the file ```name``` if it in is the current path. There is a customizable display message and the current message is ```['--- Opening ', name]```.
+#### Additional Comments
+You can customize the display message. The default is ```['--- Opening ', name]```
 
-##### Examples
-- ```OpenExample('example1') % open the first example```
-- ```OpenExample('README') % open the readme file```
+#### Example 1
+```matlab
+OpenThisFile('Example_1')
+```
+Open the file Example_1.
+
+#### Example 2
+```matlab
+OpenThisFile('README')
+```
+Open the file README.
